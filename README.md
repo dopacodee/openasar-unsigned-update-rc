@@ -1,4 +1,4 @@
-# CVE-Pending — OpenAsar Unsigned Auto-Update RCE
+# CVE-Pending — OpenAsar Unsigned Auto-Update
 
 **Target:** Discord Canary + OpenAsar bootstrap (nightly builds)  
 **Version tested:** OpenAsar `nightly-5a44615`, Discord Canary `1.0.1424`  
